@@ -1,0 +1,36 @@
+{
+  "name": "ai-exploratory-tester",
+  "version": "0.1.0",
+  "description": "An AI agent that autonomously explores a web app via Playwright, then generates and maintains a Playwright spec suite and a bug report. Powered by Claude.",
+  "scripts": {
+    "explore": "tsx src/index.ts",
+    "test": "playwright test",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "playwright",
+    "ai",
+    "claude",
+    "anthropic",
+    "exploratory-testing",
+    "test-generation",
+    "qa-automation"
+  ],
+  "author": "Roberto Moreno (RobertHardy14)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.68.0",
+    "dotenv": "^17.0.0",
+    "playwright": "^1.61.1",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
+}
