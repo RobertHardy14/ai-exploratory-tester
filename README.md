@@ -67,11 +67,11 @@ npm test          # run the generated Playwright suite against the site
 | ------------------- | --------------------------- | ------------------------------------------ |
 | `ANTHROPIC_API_KEY` | —                           | Your Claude API key (required)             |
 | `MODEL`             | `claude-opus-4-8`           | Model driving exploration                  |
-| `TARGET_URL`        | `https://with-bugs.practicesoftwaretesting.com` | Site to explore (must be one you may automate) |
+| `TARGET_URL`        | `https://www.saucedemo.com` | Site to explore (must be one you may automate) |
 | `MAX_STEPS`         | `40`                        | Hard cap on browser actions                |
 | `MAX_MINUTES`       | `8`                         | Wall-clock cap                             |
 | `SAFE_MODE`         | `true`                      | Block signup/payment/deletion submits      |
-| `DEMO_USERNAME` / `DEMO_PASSWORD` | Toolshop demo creds | Used only for the login flow               |
+| `DEMO_USERNAME` / `DEMO_PASSWORD` | saucedemo creds   | Used only for the login flow               |
 
 ## Safety
 
@@ -82,12 +82,7 @@ The agent runs against a **live** site, so guardrails default on:
   purchases. Turn it off only for a site you own (`SAFE_MODE=false`).
 - **Budgets** — `MAX_STEPS` and `MAX_MINUTES` bound cost and runtime.
 - Only use `TARGET_URL` values you are **authorized to automate**. The default,
-  [with-bugs.practicesoftwaretesting.com](https://with-bugs.practicesoftwaretesting.com),
-  is [Toolshop](https://github.com/testsmith-io/practice-software-testing), an
-  open-source testing-practice app built with Playwright in its own stack —
-  this variant seeds intentional bugs for exploratory testing to find. Default
-  account credentials are documented at the
-  [project docs](https://testsmith-io.github.io/practice-software-testing/).
+  [saucedemo.com](https://www.saucedemo.com), is a public automation-practice site.
 
 ## Layout
 
